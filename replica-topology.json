@@ -11,6 +11,13 @@
       "host": "localhost",
       "port": 3002,
       "status": "up"
+
+    },
+    {
+       "id": "replica-3",
+      "host": "localhost",
+      "port": 3003,
+      "status": "up"
     }
   ]
 }
